@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Budget and Expense Tracker | Project Report</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: "#172554",
+            brand: "#2563eb",
+            mint: "#10b981",
+            canvas: "#f5f7fb"
+          },
+          boxShadow: {
+            soft: "0 12px 35px rgba(15, 23, 42, 0.07)"
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-canvas text-slate-700 antialiased">
+  <div class="min-h-screen lg:flex">
+    <aside class="hidden lg:fixed lg:inset-y-0 lg:flex lg:w-72 lg:flex-col bg-ink text-white">
+      <div class="px-7 py-8">
+        <div class="flex items-center gap-3">
+          <div class="grid h-11 w-11 place-items-center rounded-2xl bg-blue-500 text-xl font-bold">₹</div>
+          <div>
+            <p class="font-semibold tracking-wide">Budget Tracker</p>
+            <p class="text-xs text-blue-200">Project report</p>
+          </div>
+        </div>
+      </div>
+      <nav class="flex-1 space-y-1 overflow-y-auto px-4 pb-8 text-sm">
+        <a href="#overview" class="block rounded-xl bg-white/10 px-4 py-3 font-medium">Overview</a>
+        <a href="#introduction" class="block rounded-xl px-4 py-3 text-blue-100 hover:bg-white/10">Introduction</a>
+        <a href="#requirements" class="block rounded-xl px-4 py-3 text-blue-100 hover:bg-white/10">Requirements</a>
+        <a href="#design" class="block rounded-xl px-4 py-3 text-blue-100 hover:bg-white/10">Project design</a>
+        <a href="#calculations" class="block rounded-xl px-4 py-3 text-blue-100 hover:bg-white/10">Budget & savings</a>
+        <a href="#dashboard" class="block rounded-xl px-4 py-3 text-blue-100 hover:bg-white/10">Dashboard</a>
+        <a href="#development" class="block rounded-xl px-4 py-3 text-blue-100 hover:bg-white/10">Development</a>
+        <a href="#testing" class="block rounded-xl px-4 py-3 text-blue-100 hover:bg-white/10">Testing</a>
+        <a href="#outcomes" class="block rounded-xl px-4 py-3 text-blue-100 hover:bg-white/10">Results & benefits</a>
+        <a href="#future" class="block rounded-xl px-4 py-3 text-blue-100 hover:bg-white/10">Future improvements</a>
+        <a href="#conclusion" class="block rounded-xl px-4 py-3 text-blue-100 hover:bg-white/10">Conclusion</a>
+      </nav>
+      <div class="border-t border-white/10 p-6 text-xs text-blue-200">Personal Budget and Expense Tracker</div>
+    </aside>
+
+    <main class="min-w-0 flex-1 lg:ml-72">
+      <header class="sticky top-0 z-20 border-b border-slate-200/80 bg-white/90 backdrop-blur">
+        <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-[0.18em] text-brand">Project documentation</p>
+            <h1 class="text-lg font-bold text-ink sm:text-xl">Personal Budget & Expense Tracker</h1>
+          </div>
+          <a href="#conclusion" class="rounded-xl bg-brand px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-blue-700">View conclusion</a>
+        </div>
+        <div class="flex gap-2 overflow-x-auto px-5 pb-3 lg:hidden">
+          <a href="#overview" class="whitespace-nowrap rounded-full bg-blue-50 px-3 py-1.5 text-xs font-medium text-brand">Overview</a>
+          <a href="#design" class="whitespace-nowrap rounded-full bg-slate-100 px-3 py-1.5 text-xs">Design</a>
+          <a href="#dashboard" class="whitespace-nowrap rounded-full bg-slate-100 px-3 py-1.5 text-xs">Dashboard</a>
+          <a href="#testing" class="whitespace-nowrap rounded-full bg-slate-100 px-3 py-1.5 text-xs">Testing</a>
+          <a href="#future" class="whitespace-nowrap rounded-full bg-slate-100 px-3 py-1.5 text-xs">Future</a>
+        </div>
+      </header>
+
+      <div class="mx-auto max-w-7xl space-y-8 px-5 py-8 sm:px-8 sm:py-10">
+        <section id="overview" class="overflow-hidden rounded-3xl bg-gradient-to-br from-ink via-blue-900 to-brand p-7 text-white shadow-soft sm:p-10">
+          <div class="max-w-3xl">
+            <span class="inline-flex rounded-full border border-white/20 bg-white/10 px-3 py-1 text-xs font-semibold tracking-wide text-blue-100">WORK REPORT</span>
+            <h2 class="mt-5 text-3xl font-bold leading-tight sm:text-5xl">Take control of your money.</h2>
+            <p class="mt-4 max-w-2xl text-sm leading-7 text-blue-100 sm:text-base">A structured Microsoft Excel solution for recording income, organising expenses, monitoring monthly budgets and tracking savings goals.</p>
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a href="#introduction" class="rounded-xl bg-white px-5 py-3 text-sm font-semibold text-ink hover:bg-blue-50">Explore the report</a>
+              <span class="rounded-xl border border-white/25 px-5 py-3 text-sm text-blue-100">Built with Microsoft Excel</span>
+            </div>
+          </div>
+          <div class="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-4">
+            <div class="rounded-2xl border border-white/15 bg-white/10 p-4"><p class="text-xs text-blue-100">Core focus</p><p class="mt-1 text-lg font-bold">Budgeting</p></div>
+            <div class="rounded-2xl border border-white/15 bg-white/10 p-4"><p class="text-xs text-blue-100">Tracking</p><p class="mt-1 text-lg font-bold">Expenses</p></div>
+            <div class="rounded-2xl border border-white/15 bg-white/10 p-4"><p class="text-xs text-blue-100">Analysis</p><p class="mt-1 text-lg font-bold">Visuals</p></div>
+            <div class="rounded-2xl border border-white/15 bg-white/10 p-4"><p class="text-xs text-blue-100">Goal</p><p class="mt-1 text-lg font-bold">Savings</p></div>
+          </div>
+        </section>
+
+        <section id="introduction" class="grid gap-6 lg:grid-cols-[1.4fr_0.8fr]">
+          <article class="rounded-3xl bg-white p-6 shadow-soft sm:p-8">
+            <p class="text-xs font-bold uppercase tracking-[0.18em] text-brand">01 · Introduction</p>
+            <h2 class="mt-2 text-2xl font-bold text-ink">Project background and purpose</h2>
+            <p class="mt-4 leading-7">Managing personal finances effectively is important for controlling expenses, achieving savings goals and making better financial decisions. Daily spending across food, transport, shopping, bills, entertainment and other needs can be difficult to track.</p>
+            <p class="mt-3 leading-7">To address this problem, a Personal Budget and Expense Tracker was developed using Microsoft Excel. It provides a structured method for recording income and expenditure, categorising expenses, analysing spending patterns, setting monthly budgets and monitoring savings goals.</p>
+          </article>
+          <article class="rounded-3xl border border-blue-100 bg-blue-50 p-6 sm:p-8">
+            <p class="text-xs font-bold uppercase tracking-[0.18em] text-brand">Project aim</p>
+            <h3 class="mt-2 text-xl font-bold text-ink">Organise personal finances</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-600">Design and develop an Excel-based system to record, organise, analyse and monitor personal financial activities and monthly savings goals.</p>
+            <div class="mt-5 rounded-2xl bg-white p-4">
+              <p class="text-xs font-semibold text-slate-500">Main outcome</p>
+              <p class="mt-1 font-semibold text-ink">Clearer spending visibility and better financial planning.</p>
+            </div>
+          </article>
+        </section>
+
+        <section class="grid gap-6 lg:grid-cols-2">
+          <article class="rounded-3xl bg-white p-6 shadow-soft sm:p-8">
+            <p class="text-xs font-bold uppercase tracking-[0.18em] text-brand">02 · Problem statement</p>
+            <h2 class="mt-2 text-xl font-bold text-ink">Why a tracker was needed</h2>
+            <p class="mt-3 leading-7">Without a structured tracking system, it can be difficult to identify where money is spent, calculate monthly expenditure, compare categories, monitor savings goals, identify excessive spending and make informed budget decisions.</p>
+          </article>
+          <article class="rounded-3xl bg-white p-6 shadow-soft sm:p-8">
+            <p class="text-xs font-bold uppercase tracking-[0.18em] text-brand">03 · Project objectives</p>
+            <h2 class="mt-2 text-xl font-bold text-ink">What the project set out to achieve</h2>
+            <ol class="mt-4 grid gap-2 text-sm leading-6 sm:grid-cols-2">
+              <li class="rounded-xl bg-slate-50 p-3">01. Record daily income and expenses</li>
+              <li class="rounded-xl bg-slate-50 p-3">02. Categorise expenditure</li>
+              <li class="rounded-xl bg-slate-50 p-3">03. Calculate totals automatically</li>
+              <li class="rounded-xl bg-slate-50 p-3">04. Monitor monthly budgets</li>
+              <li class="rounded-xl bg-slate-50 p-3">05. Create visual charts</li>
+              <li class="rounded-xl bg-slate-50 p-3">06. Establish savings targets</li>
+              <li class="rounded-xl bg-slate-50 p-3">07. Identify unnecessary spending</li>
+              <li class="rounded-xl bg-slate-50 p-3">08. Improve financial organisation</li>
+              <li class="rounded-xl bg-slate-50 p-3">09. Use Excel formulas and functions</li>
+              <li class="rounded-xl bg-slate-50 p-3">10. Keep the system maintainable</li>
+            </ol>
+          </article>
+        </section>
+
+        <section id="requirements" class="rounded-3xl bg-white p-6 shadow-soft sm:p-8">
+          <p class="text-xs font-bold uppercase tracking-[0.18em] text-brand">04 · Tools and requirements</p>
+          <h2 class="mt-2 text-2xl font-bold text-ink">Tools and technologies used</h2>
+          <div class="mt-5 flex flex-wrap gap-2">
+            <span class="rounded-full bg-green-50 px-4 py-2 text-sm font-semibold text-green-700">Microsoft Excel</span>
+            <span class="rounded-full bg-blue-50 px-4 py-2 text-sm font-semibold text-blue-700">Worksheets & tables</span>
+            <span class="rounded-full bg-violet-50 px-4 py-2 text-sm font-semibold text-violet-700">Formulas & functions</span>
+            <span class="rounded-full bg-amber-50 px-4 py-2 text-sm font-semibold text-amber-700">Charts & PivotTables</span>
+            <span class="rounded-full bg-slate-100 px-4 py-2 text-sm font-semibold text-slate-700">Data validation</span>
+          </div>
+          <div class="mt-6 grid gap-6 md:grid-cols-2">
+            <div><h3 class="font-bold text-ink">Functional requirements</h3><ul class="mt-3 list-disc space-y-2 pl-5 text-sm leading-6"><li>Record income, expenses and transaction dates.</li><li>Assign categories to expenses.</li><li>Calculate total income, expenses and remaining balance.</li><li>Track monthly savings and compare actual spending with planned budgets.</li><li>Display spending information using charts.</li></ul></div>
+            <div><h3 class="font-bold text-ink">Non-functional requirements</h3><ul class="mt-3 list-disc space-y-2 pl-5 text-sm leading-6"><li>Easy to use and update.</li><li>Organised, accurate and understandable.</li><li>Flexible enough to accommodate new transactions.</li><li>Visually clear.</li></ul></div>
+          </div>
+          <div class="mt-6 rounded-2xl bg-slate-50 p-5">
+            <h3 class="font-semibold text-ink">Excel features</h3>
+            <p class="mt-2 text-sm leading-6 text-slate-600">SUM, IF, SUMIF/SUMIFS, percentage calculations, sorting and filtering, conditional formatting, charts, data validation, PivotTables and dashboard-style summaries.</p>
+          </div>
+        </section>
+
+        <section id="design" class="space-y-6">
+          <div><p class="text-xs font-bold uppercase tracking-[0.18em] text-brand">05 · Project design</p><h2 class="mt-2 text-2xl font-bold text-ink">How financial information is organised</h2></div>
+          <article class="rounded-3xl bg-white p-6 shadow-soft sm:p-8">
+            <h3 class="text-lg font-bold text-ink">Transaction table</h3>
+            <p class="mt-2 text-sm leading-6">The transaction table records individual financial transactions using a consistent structure.</p>
+            <div class="mt-5 overflow-x-auto">
+              <table class="w-full min-w-[560px] text-left text-sm">
+                <thead><tr class="border-b border-slate-200 text-xs uppercase tracking-wide text-slate-500"><th class="pb-3 pr-4">Date</th><th class="pb-3 pr-4">Description</th><th class="pb-3 pr-4">Category</th><th class="pb-3 pr-4">Type</th><th class="pb-3 text-right">Amount</th></tr></thead>
+                <tbody class="divide-y divide-slate-100">
+                  <tr><td class="py-3 pr-4">01/09/2026</td><td class="py-3 pr-4 font-medium">Salary</td><td class="py-3 pr-4">Income</td><td class="py-3 pr-4"><span class="rounded-full bg-green-50 px-2.5 py-1 text-xs font-semibold text-green-700">Income</span></td><td class="py-3 text-right font-semibold">£1,500</td></tr>
+                  <tr><td class="py-3 pr-4">02/09/2026</td><td class="py-3 pr-4 font-medium">Groceries</td><td class="py-3 pr-4">Food</td><td class="py-3 pr-4"><span class="rounded-full bg-rose-50 px-2.5 py-1 text-xs font-semibold text-rose-700">Expense</span></td><td class="py-3 text-right font-semibold">£45</td></tr>
+                  <tr><td class="py-3 pr-4">03/09/2026</td><td class="py-3 pr-4 font-medium">Bus</td><td class="py-3 pr-4">Transport</td><td class="py-3 pr-4"><span class="rounded-full bg-rose-50 px-2.5 py-1 text-xs font-semibold text-rose-700">Expense</span></td><td class="py-3 text-right font-semibold">£10</td></tr>
+                  <tr><td class="py-3 pr-4">05/09/2026</td><td class="py-3 pr-4 font-medium">Clothes</td><td class="py-3 pr-4">Shopping</td><td class="py-3 pr-4"><span class="rounded-full bg-rose-50 px-2.5 py-1 text-xs font-semibold text-rose-700">Expense</span></td><td class="py-3 text-right font-semibold">£60</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+          <div class="grid gap-6 md:grid-cols-2">
+            <article class="rounded-3xl bg-white p-6 shadow-soft"><h3 class="font-bold text-ink">Expense categories</h3><div class="mt-4 flex flex-wrap gap-2"><span class="rounded-lg bg-orange-50 px-3 py-2 text-sm text-orange-700">Food</span><span class="rounded-lg bg-blue-50 px-3 py-2 text-sm text-blue-700">Transport</span><span class="rounded-lg bg-violet-50 px-3 py-2 text-sm text-violet-700">Shopping</span><span class="rounded-lg bg-amber-50 px-3 py-2 text-sm text-amber-700">Bills</span><span class="rounded-lg bg-pink-50 px-3 py-2 text-sm text-pink-700">Entertainment</span><span class="rounded-lg bg-emerald-50 px-3 py-2 text-sm text-emerald-700">Rent</span><span class="rounded-lg bg-cyan-50 px-3 py-2 text-sm text-cyan-700">Education</span><span class="rounded-lg bg-rose-50 px-3 py-2 text-sm text-rose-700">Health</span><span class="rounded-lg bg-slate-100 px-3 py-2 text-sm text-slate-700">Other</span></div><p class="mt-4 text-sm leading-6 text-slate-600">Categorisation allows expenses to be compared and analysed individually.</p></article>
+            <article class="rounded-3xl bg-white p-6 shadow-soft"><h3 class="font-bold text-ink">Income tracking</h3><p class="mt-3 text-sm leading-6">The tracker records different sources of income, such as salary, part-time employment, freelance income and other income.</p><div class="mt-4 rounded-2xl bg-green-50 p-4"><p class="text-xs font-semibold uppercase tracking-wide text-green-700">Calculation</p><p class="mt-1 font-semibold text-green-900">Total Income = Sum of all Income Transactions</p></div></article>
+          </div>
+        </section>
+
+        <section id="calculations" class="grid gap-6 lg:grid-cols-2">
+          <article class="rounded-3xl bg-white p-6 shadow-soft sm:p-8">
+            <p class="text-xs font-bold uppercase tracking-[0.18em] text-brand">06 · Expense calculation</p>
+            <h2 class="mt-2 text-xl font-bold text-ink">Calculate total expenditure</h2>
+            <p class="mt-3 leading-7">Daily expenses are recorded in the transaction table and grouped according to their categories. Excel formulas can automate calculations so totals update when new transactions are added.</p>
+            <div class="mt-5 rounded-2xl bg-slate-50 p-4 font-semibold text-ink">Total Expenses = Food + Transport + Shopping + Bills + Other Expenses</div>
+          </article>
+          <article class="rounded-3xl bg-white p-6 shadow-soft sm:p-8">
+            <p class="text-xs font-bold uppercase tracking-[0.18em] text-brand">07 · Budget calculation</p>
+            <h2 class="mt-2 text-xl font-bold text-ink">Planned versus actual spending</h2>
+            <div class="mt-4 overflow-x-auto"><table class="w-full min-w-[390px] text-sm"><thead><tr class="border-b text-left text-xs uppercase text-slate-500"><th class="py-2">Category</th><th class="py-2 text-right">Budget</th><th class="py-2 text-right">Actual</th><th class="py-2 text-right">Difference</th></tr></thead><tbody class="divide-y divide-slate-100"><tr><td class="py-3">Food</td><td class="text-right">£200</td><td class="text-right">£180</td><td class="text-right font-semibold text-green-700">£20</td></tr><tr><td class="py-3">Transport</td><td class="text-right">£100</td><td class="text-right">£120</td><td class="text-right font-semibold text-rose-700">-£20</td></tr><tr><td class="py-3">Shopping</td><td class="text-right">£150</td><td class="text-right">£100</td><td class="text-right font-semibold text-green-700">£50</td></tr><tr><td class="py-3">Bills</td><td class="text-right">£300</td><td class="text-right">£300</td><td class="text-right">£0</td></tr></tbody></table></div>
+            <p class="mt-4 rounded-xl bg-blue-50 p-3 text-sm font-semibold text-blue-900">Difference = Monthly Budget − Actual Spending</p>
+            <p class="mt-2 text-xs leading-5 text-slate-500">A positive value indicates spending is below budget; a negative value indicates overspending.</p>
+          </article>
+          <article class="rounded-3xl bg-white p-6 shadow-soft sm:p-8 lg:col-span-2">
+            <p class="text-xs font-bold uppercase tracking-[0.18em] text-brand">08 · Savings tracking</p>
+            <h2 class="mt-2 text-xl font-bold text-ink">Monitor progress towards savings goals</h2>
+            <div class="mt-5 grid gap-4 sm:grid-cols-3">
+              <div class="rounded-2xl bg-slate-50 p-5"><p class="text-xs text-slate-500">Monthly income</p><p class="mt-1 text-2xl font-bold text-ink">£1,500</p></div>
+              <div class="rounded-2xl bg-slate-50 p-5"><p class="text-xs text-slate-500">Monthly expenses</p><p class="mt-1 text-2xl font-bold text-ink">£1,100</p></div>
+              <div class="rounded-2xl bg-green-50 p-5"><p class="text-xs text-green-700">Actual savings</p><p class="mt-1 text-2xl font-bold text-green-800">£400</p></div>
+            </div>
+            <p class="mt-4 text-sm leading-6">Savings = Total Income − Total Expenses. With a savings target of £500 and actual savings of £400, the remaining savings target is £100.</p>
+          </article>
+        </section>
+
+        <section class="rounded-3xl bg-white p-6 shadow-soft sm:p-8">
+          <p class="text-xs font-bold uppercase tracking-[0.18em] text-brand">09 · Data analysis & visualisation</p>
+          <h2 class="mt-2 text-2xl font-bold text-ink">Turn transactions into useful information</h2>
+          <p class="mt-3 max-w-3xl leading-7">The collected financial data can be analysed to identify spending patterns, highest expenditure categories, monthly trends, budget overruns, savings progress and expenses that could potentially be reduced.</p>
+          <div class="mt-6 grid gap-4 md:grid-cols-3">
+            <div class="rounded-2xl border border-slate-100 p-5"><div class="grid h-10 w-10 place-items-center rounded-xl bg-blue-50 text-lg text-brand">◔</div><h3 class="mt-4 font-bold text-ink">Pie chart</h3><p class="mt-2 text-sm leading-6 text-slate-600">Shows the percentage of total expenditure represented by each category.</p></div>
+            <div class="rounded-2xl border border-slate-100 p-5"><div class="grid h-10 w-10 place-items-center rounded-xl bg-violet-50 text-lg text-violet-700">▥</div><h3 class="mt-4 font-bold text-ink">Column chart</h3><p class="mt-2 text-sm leading-6 text-slate-600">Compares budgeted expenditure with actual expenditure.</p></div>
+            <div class="rounded-2xl border border-slate-100 p-5"><div class="grid h-10 w-10 place-items-center rounded-xl bg-green-50 text-lg text-green-700">⌁</div><h3 class="mt-4 font-bold text-ink">Line chart</h3><p class="mt-2 text-sm leading-6 text-slate-600">Monitors changes in monthly spending or savings over time.</p></div>
+          </div>
+        </section>
+
+        <section id="dashboard" class="rounded-3xl bg-ink p-6 text-white shadow-soft sm:p-8">
+          <p class="text-xs font-bold uppercase tracking-[0.18em] text-blue-200">10 · Dashboard</p>
+          <h2 class="mt-2 text-2xl font-bold">Monthly financial summary</h2>
+          <p class="mt-2 max-w-2xl text-sm leading-6 text-blue-100">A summary dashboard provides a quick overview of the user's financial situation.</p>
+          <div class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            <div class="rounded-2xl bg-white/10 p-5"><p class="text-xs text-blue-200">Total income</p><p class="mt-2 text-2xl font-bold">£1,500</p></div>
+            <div class="rounded-2xl bg-white/10 p-5"><p class="text-xs text-blue-200">Total expenses</p><p class="mt-2 text-2xl font-bold">£1,100</p></div>
+            <div class="rounded-2xl bg-emerald-400/15 p-5"><p class="text-xs text-emerald-200">Total savings</p><p class="mt-2 text-2xl font-bold text-emerald-100">£400</p></div>
+            <div class="rounded-2xl bg-white/10 p-5"><p class="text-xs text-blue-200">Savings target</p><p class="mt-2 text-2xl font-bold">£500</p></div>
+          </div>
+          <div class="mt-5 rounded-2xl bg-white p-5 text-ink">
+            <div class="flex items-center justify-between text-sm"><span class="font-semibold">Savings target progress</span><span class="font-bold">80%</span></div>
+            <div class="mt-3 h-3 overflow-hidden rounded-full bg-slate-100"><div class="h-full w-4/5 rounded-full bg-emerald-500"></div></div>
+            <p class="mt-2 text-xs text-slate-500">Actual savings £400 · Remaining target £100</p>
+          </div>
+          <p class="mt-4 text-xs leading-5 text-blue-200">Other dashboard information can include remaining budget, highest spending category, monthly expense chart and category spending chart.</p>
+        </section>
+
+        <section id="development" class="rounded-3xl bg-white p-6 shadow-soft sm:p-8">
+          <p class="text-xs font-bold uppercase tracking-[0.18em] text-brand">11 · Development process</p>
+          <h2 class="mt-2 text-2xl font-bold text-ink">Eight stages of development</h2>
+          <div class="mt-7 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <div class="rounded-2xl bg-slate-50 p-5"><span class="text-xs font-bold text-brand">STAGE 01</span><h3 class="mt-2 font-bold text-ink">Identify the problem</h3><p class="mt-2 text-sm leading-6 text-slate-600">Identify difficulties in monitoring daily expenditure and monthly savings.</p></div>
+            <div class="rounded-2xl bg-slate-50 p-5"><span class="text-xs font-bold text-brand">STAGE 02</span><h3 class="mt-2 font-bold text-ink">Gather requirements</h3><p class="mt-2 text-sm leading-6 text-slate-600">Identify dates, descriptions, categories, income, expenses, budgets and savings targets.</p></div>
+            <div class="rounded-2xl bg-slate-50 p-5"><span class="text-xs font-bold text-brand">STAGE 03</span><h3 class="mt-2 font-bold text-ink">Design spreadsheet</h3><p class="mt-2 text-sm leading-6 text-slate-600">Create areas for transactions, budgets, calculations and analysis.</p></div>
+            <div class="rounded-2xl bg-slate-50 p-5"><span class="text-xs font-bold text-brand">STAGE 04</span><h3 class="mt-2 font-bold text-ink">Enter data</h3><p class="mt-2 text-sm leading-6 text-slate-600">Enter sample or personal financial transactions.</p></div>
+            <div class="rounded-2xl bg-slate-50 p-5"><span class="text-xs font-bold text-brand">STAGE 05</span><h3 class="mt-2 font-bold text-ink">Apply formulas</h3><p class="mt-2 text-sm leading-6 text-slate-600">Calculate income, expenses, balance, savings, category totals and budget differences.</p></div>
+            <div class="rounded-2xl bg-slate-50 p-5"><span class="text-xs font-bold text-brand">STAGE 06</span><h3 class="mt-2 font-bold text-ink">Create visuals</h3><p class="mt-2 text-sm leading-6 text-slate-600">Create charts to represent spending and savings information.</p></div>
+            <div class="rounded-2xl bg-slate-50 p-5"><span class="text-xs font-bold text-brand">STAGE 07</span><h3 class="mt-2 font-bold text-ink">Test the tracker</h3><p class="mt-2 text-sm leading-6 text-slate-600">Enter transactions and verify calculations and chart updates.</p></div>
+            <div class="rounded-2xl bg-slate-50 p-5"><span class="text-xs font-bold text-brand">STAGE 08</span><h3 class="mt-2 font-bold text-ink">Final improvements</h3><p class="mt-2 text-sm leading-6 text-slate-600">Organise and format the spreadsheet for clarity and ease of use.</p></div>
+          </div>
+        </section>
+
+        <section id="testing" class="rounded-3xl bg-white p-6 shadow-soft sm:p-8">
+          <p class="text-xs font-bold uppercase tracking-[0.18em] text-brand">12 · Testing</p>
+          <h2 class="mt-2 text-2xl font-bold text-ink">Test cases and results</h2>
+          <div class="mt-5 overflow-x-auto"><table class="w-full min-w-[600px] text-left text-sm"><thead><tr class="border-b border-slate-200 text-xs uppercase tracking-wide text-slate-500"><th class="pb-3">Test</th><th class="pb-3">Expected result</th><th class="pb-3 text-right">Result</th></tr></thead><tbody class="divide-y divide-slate-100">
+            <tr><td class="py-3">Add income</td><td>Total income increases</td><td class="text-right"><span class="rounded-full bg-green-50 px-3 py-1 text-xs font-semibold text-green-700">Successful</span></td></tr>
+            <tr><td class="py-3">Add expense</td><td>Total expenses increase</td><td class="text-right"><span class="rounded-full bg-green-50 px-3 py-1 text-xs font-semibold text-green-700">Successful</span></td></tr>
+            <tr><td class="py-3">Add food expense</td><td>Food category updates</td><td class="text-right"><span class="rounded-full bg-green-50 px-3 py-1 text-xs font-semibold text-green-700">Successful</span></td></tr>
+            <tr><td class="py-3">Add transport expense</td><td>Transport category updates</td><td class="text-right"><span class="rounded-full bg-green-50 px-3 py-1 text-xs font-semibold text-green-700">Successful</span></td></tr>
+            <tr><td class="py-3">Calculate savings</td><td>Income minus expenses</td><td class="text-right"><span class="rounded-full bg-green-50 px-3 py-1 text-xs font-semibold text-green-700">Successful</span></td></tr>
+            <tr><td class="py-3">Exceed budget</td><td>Difference shows overspending</td><td class="text-right"><span class="rounded-full bg-green-50 px-3 py-1 text-xs font-semibold text-green-700">Successful</span></td></tr>
+            <tr><td class="py-3">Add new transaction</td><td>Summary updates</td><td class="text-right"><span class="rounded-full bg-green-50 px-3 py-1 text-xs font-semibold text-green-700">Successful</span></td></tr>
+            <tr><td class="py-3">Update expense</td><td>Calculations reflect change</td><td class="text-right"><span class="rounded-full bg-green-50 px-3 py-1 text-xs font-semibold text-green-700">Successful</span></td></tr>
+          </tbody></table></div>
+          <p class="mt-4 text-sm leading-6 text-slate-600">Testing helped identify and reduce calculation and data-entry errors.</p>
+        </section>
+
+        <section class="grid gap-6 lg:grid-cols-2">
+          <article class="rounded-3xl bg-white p-6 shadow-soft sm:p-8">
+            <p class="text-xs font-bold uppercase tracking-[0.18em] text-brand">13 · Challenges faced</p>
+            <h2 class="mt-2 text-xl font-bold text-ink">Challenges and solutions</h2>
+            <div class="mt-5 space-y-4">
+              <div><h3 class="font-semibold text-ink">Data organisation</h3><p class="mt-1 text-sm leading-6 text-slate-600">Large numbers of transactions can be difficult to manage. A standard transaction table and predefined categories were used.</p></div>
+              <div><h3 class="font-semibold text-ink">Calculation errors</h3><p class="mt-1 text-sm leading-6 text-slate-600">Formulas were checked using sample calculations and test data.</p></div>
+              <div><h3 class="font-semibold text-ink">Categorisation</h3><p class="mt-1 text-sm leading-6 text-slate-600">A fixed list of categories was established to maintain consistency.</p></div>
+              <div><h3 class="font-semibold text-ink">Data visualisation</h3><p class="mt-1 text-sm leading-6 text-slate-600">Different charts were selected depending on the information being presented.</p></div>
+            </div>
+          </article>
+          <article class="rounded-3xl bg-white p-6 shadow-soft sm:p-8">
+            <p class="text-xs font-bold uppercase tracking-[0.18em] text-brand">14 · Skills developed</p>
+            <h2 class="mt-2 text-xl font-bold text-ink">Technical and transferable skills</h2>
+            <h3 class="mt-5 text-sm font-bold text-slate-500">TECHNICAL SKILLS</h3><div class="mt-3 flex flex-wrap gap-2"><span class="rounded-lg bg-blue-50 px-3 py-2 text-sm text-blue-700">Microsoft Excel</span><span class="rounded-lg bg-blue-50 px-3 py-2 text-sm text-blue-700">Spreadsheet development</span><span class="rounded-lg bg-blue-50 px-3 py-2 text-sm text-blue-700">Formulas</span><span class="rounded-lg bg-blue-50 px-3 py-2 text-sm text-blue-700">Data analysis</span><span class="rounded-lg bg-blue-50 px-3 py-2 text-sm text-blue-700">Data organisation</span><span class="rounded-lg bg-blue-50 px-3 py-2 text-sm text-blue-700">Visualisation</span><span class="rounded-lg bg-blue-50 px-3 py-2 text-sm text-blue-700">Charts & tables</span><span class="rounded-lg bg-blue-50 px-3 py-2 text-sm text-blue-700">Dashboard development</span></div>
+            <h3 class="mt-6 text-sm font-bold text-slate-500">TRANSFERABLE SKILLS</h3><div class="mt-3 flex flex-wrap gap-2"><span class="rounded-lg bg-green-50 px-3 py-2 text-sm text-green-700">Problem solving</span><span class="rounded-lg bg-green-50 px-3 py-2 text-sm text-green-700">Organisation</span><span class="rounded-lg bg-green-50 px-3 py-2 text-sm text-green-700">Time management</span><span class="rounded-lg bg-green-50 px-3 py-2 text-sm text-green-700">Attention to detail</span><span class="rounded-lg bg-green-50 px-3 py-2 text-sm text-green-700">Financial planning</span><span class="rounded-lg bg-green-50 px-3 py-2 text-sm text-green-700">Analytical thinking</span><span class="rounded-lg bg-green-50 px-3 py-2 text-sm text-green-700">Decision-making</span></div>
+          </article>
+        </section>
+
+        <section id="outcomes" class="rounded-3xl bg-white p-6 shadow-soft sm:p-8">
+          <p class="text-xs font-bold uppercase tracking-[0.18em] text-brand">15 · Results and benefits</p>
+          <h2 class="mt-2 text-2xl font-bold text-ink">Project outcomes</h2>
+          <p class="mt-3 max-w-3xl leading-7">The completed tracker provided a structured method for managing personal finances. It improved visibility of daily expenditure, helped identify spending patterns, supported monthly budget monitoring, tracked savings targets and organised financial information in one location.</p>
+          <div class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            <div class="rounded-2xl bg-slate-50 p-4"><h3 class="font-semibold text-ink">Financial awareness</h3><p class="mt-1 text-sm text-slate-600">Spending can be reviewed regularly.</p></div>
+            <div class="rounded-2xl bg-slate-50 p-4"><h3 class="font-semibold text-ink">Improved organisation</h3><p class="mt-1 text-sm text-slate-600">Information is maintained in one structured spreadsheet.</p></div>
+            <div class="rounded-2xl bg-slate-50 p-4"><h3 class="font-semibold text-ink">Expense monitoring</h3><p class="mt-1 text-sm text-slate-600">Spending can be monitored by category.</p></div>
+            <div class="rounded-2xl bg-slate-50 p-4"><h3 class="font-semibold text-ink">Savings management</h3><p class="mt-1 text-sm text-slate-600">Monthly savings targets can be established and monitored.</p></div>
+            <div class="rounded-2xl bg-slate-50 p-4"><h3 class="font-semibold text-ink">Data-driven decisions</h3><p class="mt-1 text-sm text-slate-600">Charts and calculations support financial planning.</p></div>
+            <div class="rounded-2xl bg-slate-50 p-4"><h3 class="font-semibold text-ink">Easy maintenance</h3><p class="mt-1 text-sm text-slate-600">New transactions can be added regularly.</p></div>
+            <div class="rounded-2xl bg-slate-50 p-4 sm:col-span-2 lg:col-span-3"><h3 class="font-semibold text-ink">Cost effective</h3><p class="mt-1 text-sm text-slate-600">The system can be developed using Microsoft Excel without specialised financial software.</p></div>
+          </div>
+        </section>
+
+        <section id="future" class="rounded-3xl border border-blue-100 bg-blue-50 p-6 sm:p-8">
+          <p class="text-xs font-bold uppercase tracking-[0.18em] text-brand">16 · Future improvements</p>
+          <h2 class="mt-2 text-2xl font-bold text-ink">Opportunities to extend the project</h2>
+          <div class="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            <p class="rounded-xl bg-white p-4 text-sm">Automated monthly reports</p><p class="rounded-xl bg-white p-4 text-sm">Interactive Excel dashboards</p><p class="rounded-xl bg-white p-4 text-sm">PivotTables and PivotCharts</p><p class="rounded-xl bg-white p-4 text-sm">Automatic budget alerts</p><p class="rounded-xl bg-white p-4 text-sm">Conditional formatting for overspending</p><p class="rounded-xl bg-white p-4 text-sm">Monthly and yearly comparisons</p><p class="rounded-xl bg-white p-4 text-sm">Savings progress graphs</p><p class="rounded-xl bg-white p-4 text-sm">Automated category analysis</p><p class="rounded-xl bg-white p-4 text-sm">Bank transaction integration where appropriate</p><p class="rounded-xl bg-white p-4 text-sm">Web-based or mobile version</p><p class="rounded-xl bg-white p-4 text-sm">Database integration for larger datasets</p>
+          </div>
+          <p class="mt-5 text-sm leading-7 text-slate-700">A future version could also use Python, SQL or a web application to create a more advanced financial management system.</p>
+        </section>
+
+        <section id="conclusion" class="rounded-3xl bg-gradient-to-br from-ink to-blue-800 p-7 text-white shadow-soft sm:p-10">
+          <p class="text-xs font-bold uppercase tracking-[0.18em] text-blue-200">17 · Conclusion</p>
+          <h2 class="mt-2 text-3xl font-bold">A practical approach to personal finance.</h2>
+          <p class="mt-5 max-w-4xl leading-7 text-blue-100">The Personal Budget and Expense Tracker project addressed the problem of managing and analysing personal financial information. Microsoft Excel was used to create a structured system for recording income and expenditure, categorising expenses, calculating savings, monitoring budgets and presenting financial information through charts.</p>
+          <p class="mt-3 max-w-4xl leading-7 text-blue-100">The project provided practical experience in Excel, data analysis, data visualisation, organisation and problem solving. Overall, it achieved its main objective of creating an organised and easy-to-use system for monitoring personal finances and improving awareness of spending and savings patterns.</p>
+          <a href="#overview" class="mt-7 inline-flex rounded-xl bg-white px-5 py-3 text-sm font-semibold text-ink hover:bg-blue-50">Back to top ↑</a>
+        </section>
+
+        <footer class="pb-6 text-center text-xs text-slate-400">Personal Budget and Expense Tracker · Project Work Report</footer>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
